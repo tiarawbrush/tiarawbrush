@@ -28,6 +28,4 @@
 
 ## 📫 Connect With Me
 
-💼 LinkedIn
-
 📧 apriliitara39@gmail.com
